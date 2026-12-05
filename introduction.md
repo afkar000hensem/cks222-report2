@@ -1,0 +1,1 @@
+**Target company and feature:** Maybank, Online Payment with authorisation with Secure2u (MAE app). **Scope and Limitation:** We do not have access to Maybank's confidential internal information about Secure2u, especially in their software development processes.
