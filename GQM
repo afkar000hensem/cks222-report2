@@ -1,0 +1,17 @@
+## Goal
+Analyze [Object: product, process, feature, or system]
+for the purpose of [Purpose: understanding, evaluating, predicting, or improving]
+with respect to [Quality Focus: reliability, speed, adoption, cost, security]
+from the viewpoint of [Viewpoint: users, engineering leads, support, management]
+in the context of [Context: team, plan, release cycle, environment].
+
+## Measurement Plan
+
+| Question ID | Question | Metric Name | Formula / Source | Target / Baseline | Owner |
+| --- | --- | --- | --- | --- | --- |
+| Q1 | [What determines whether the goal is met?] | [Metric] | [Calculation / tool] | [Baseline -> Target] | [Name/Role] |
+| Q2 | [Is the process/behavior actually happening?] | [Metric] | [Calculation / tool] | [Baseline -> Target] | [Name/Role] |
+| Q3 | [What blockers or regressions show up?] | [Metric] | [Calculation / tool] | [Baseline -> Target] | [Name/Role] |
+
+## Metric Definitions (Optional, for shared metrics)
+- **Metric Name**: Brief summary, unit of measurement, data source, and what "good" vs. "bad" ranges mean.
