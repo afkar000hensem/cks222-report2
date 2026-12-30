@@ -1,0 +1,48 @@
+# Project Sprint Metrics: Burnup & Burndown Charts
+
+This repository tracks a 10-day software development sprint (60 total story points, including a +10 point scope increase on Day 5).
+
+---
+
+## 1. Sprint Burndown Chart
+Tracks **remaining work** against the ideal pace. A spike on Day 5 reflects newly added scope.
+
+```mermaid
+xychart-beta
+    title "Sprint 1 Burndown (Remaining Story Points)"
+    x-axis ["Day 1", "Day 2", "Day 3", "Day 4", "Day 5", "Day 6", "Day 7", "Day 8", "Day 9", "Day 10"]
+    y-axis "Story Points" 0 --> 65
+    line "Ideal Remaining" [50, 44.4, 38.9, 33.3, 27.8, 22.2, 16.7, 11.1, 5.6, 0]
+    line "Actual Remaining" [50, 45, 38, 32, 42, 34, 24, 15, 6, 0]
+```
+
+---
+
+## 2. Sprint Burnup Chart
+Tracks **completed work** against **total scope**, making scope creep on Day 5 clearly visible as a separate line.
+
+```mermaid
+xychart-beta
+    title "Sprint 1 Burnup (Completed Work vs. Total Scope)"
+    x-axis ["Day 1", "Day 2", "Day 3", "Day 4", "Day 5", "Day 6", "Day 7", "Day 8", "Day 9", "Day 10"]
+    y-axis "Story Points" 0 --> 65
+    line "Total Scope" [50, 50, 50, 50, 60, 60, 60, 60, 60, 60]
+    line "Completed Work" [0, 5, 12, 18, 18, 26, 36, 45, 54, 60]
+```
+
+---
+
+## Sprint Data Summary
+
+| Day | Total Scope | Work Completed | Remaining Work | Notes |
+| :--- | :---: | :---: | :---: | :--- |
+| **Day 1** | 50 | 0 | 50 | Sprint kickoff |
+| **Day 2** | 50 | 5 | 45 | Initial setup tasks done |
+| **Day 3** | 50 | 12 | 38 | Steady velocity |
+| **Day 4** | 50 | 18 | 32 | Core module finished |
+| **Day 5** | 60 | 18 | 42 | **+10 pts scope added** |
+| **Day 6** | 60 | 26 | 34 | Recovered pace |
+| **Day 7** | 60 | 36 | 24 | High output day |
+| **Day 8** | 60 | 45 | 15 | QA & bug fixes |
+| **Day 9** | 60 | 54 | 6 | Final features merged |
+| **Day 10** | 60 | 60 | 0 | Sprint complete |
