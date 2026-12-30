@@ -1,0 +1,3 @@
+Defect Rate (%) = (Total number of defective items / Total number of item tested or delivered) * 100
+Defect density = Total confirmed defects/ Total size delivered(eg story point or KLOC)
+Sprint velocity = Sum(Completed points across N sprints) / N
